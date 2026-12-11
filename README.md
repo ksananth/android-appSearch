@@ -15,7 +15,6 @@ The sample runs without a banking backend. App preferences and the demo card sta
 
 ## Run
 
-Open the folder in Android Studio and run the `app` configuration, or run `.\gradlew.bat assembleDebug`. Use JDK 17+ and Android SDK 37. The app supports Android 8.0 and up.
 
 - In **Keywords**, try `Accountnumber`, `IBAN`, `settings`, or `parrainage`. Jetpack AppSearch indexes each feature and its search aliases.
 - In **Natural language**, try “Someone took my card” ML Kit uses Gemini Nano on compatible devices and falls back to AppSearch when the model is unavailable. Use **Download model** if prompted.
